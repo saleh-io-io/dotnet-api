@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|c:\\users\\saleh\\documents\\dotnetsolutions\\firstapi\\firstapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|solutionrelative:firstapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|c:\\users\\saleh\\documents\\dotnetsolutions\\firstapi\\firstapi\\firstapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|solutionrelative:firstapi\\firstapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|c:\\users\\saleh\\documents\\dotnetsolutions\\firstapi\\firstapi\\data\\firstapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|solutionrelative:firstapi\\data\\firstapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|c:\\users\\saleh\\documents\\dotnetsolutions\\firstapi\\firstapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|solutionrelative:firstapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|c:\\users\\saleh\\documents\\dotnetsolutions\\firstapi\\firstapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|solutionrelative:firstapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|c:\\users\\saleh\\documents\\dotnetsolutions\\firstapi\\firstapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2EAE204-6C62-4E7D-9670-B8E773E96BA9}|firstApi\\firstApi.csproj|solutionrelative:firstapi\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FirstApiContext.cs",
+              "DocumentMoniker": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\Data\\FirstApiContext.cs",
+              "RelativeDocumentMoniker": "firstApi\\Data\\FirstApiContext.cs",
+              "ToolTip": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\Data\\FirstApiContext.cs",
+              "RelativeToolTip": "firstApi\\Data\\FirstApiContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T08:40:56.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "firstApi\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "firstApi\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAowG8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T10:57:11.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "firstApi.http",
+              "DocumentMoniker": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\firstApi.http",
+              "RelativeDocumentMoniker": "firstApi\\firstApi.http",
+              "ToolTip": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\firstApi.http",
+              "RelativeToolTip": "firstApi\\firstApi.http",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-27T11:05:54.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\Program.cs",
+              "RelativeDocumentMoniker": "firstApi\\Program.cs",
+              "ToolTip": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\Program.cs",
+              "RelativeToolTip": "firstApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T11:20:16.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\appsettings.json",
+              "RelativeDocumentMoniker": "firstApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\appsettings.json",
+              "RelativeToolTip": "firstApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T08:28:27.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "firstApi\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\saleh\\Documents\\dotNetSolutions\\firstApi\\firstApi\\Models\\Book.cs",
+              "RelativeToolTip": "firstApi\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T10:54:08.919Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

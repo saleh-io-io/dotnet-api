@@ -1,0 +1,36 @@
+@rootUrl = http://localhost:5172
+
+GET {{rootUrl}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books
+Accept: application/json
+
+###
+GET {{rootUrl}}/api/books/2
+Accept: application/json
+
+###
+POST {{rootUrl}}/api/books
+Content-Type: application/json
+{
+    "title": "smile book",
+    "author": "one man",
+    "yearPublished": 1920
+}
+
+###
+PUT {{rootUrl}}/api/books/3
+Content-type: application/json
+{
+    "id": 3, 
+    "title": "smile book",
+    "author": "one man",
+    "yearPublished": 1920
+     
+}
+
+###
+DELETE {{rootUrl}}/api/books/1
+Accept: application/json
